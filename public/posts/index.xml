@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on jxqxs 的个人博客</title>
+    <link>https://jxqxs.github.io/posts/</link>
+    <description>Recent content in Posts on jxqxs 的个人博客</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 10 Mar 2026 10:00:00 +0800</lastBuildDate>
+    <atom:link href="https://jxqxs.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hugo &#43; PaperMod 搭建个人博客教程</title>
+      <link>https://jxqxs.github.io/posts/hugo-papermod-%E5%85%A5%E9%97%A8/</link>
+      <pubDate>Tue, 10 Mar 2026 10:00:00 +0800</pubDate>
+      <guid>https://jxqxs.github.io/posts/hugo-papermod-%E5%85%A5%E9%97%A8/</guid>
+      <description>手把手教你用 Hugo 和 PaperMod 主题搭建简约美观的个人博客</description>
+    </item>
+    <item>
+      <title>我的第一篇Hugo博客</title>
+      <link>https://jxqxs.github.io/posts/first-post/</link>
+      <pubDate>Tue, 10 Mar 2026 10:00:00 +0800</pubDate>
+      <guid>https://jxqxs.github.io/posts/first-post/</guid>
+      <description>&lt;h1 id=&#34;我的第一篇hugo博客&#34;&gt;我的第一篇Hugo博客&lt;/h1&gt;
+&lt;p&gt;终于用Hugo+GitHub Pages搭建好个人博客啦！🎉&lt;/p&gt;
+&lt;h2 id=&#34;为什么选择hugo&#34;&gt;为什么选择Hugo？&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;速度快，生成静态文件秒级完成&lt;/li&gt;
+&lt;li&gt;免费托管，不用花一分钱&lt;/li&gt;
+&lt;li&gt;自定义程度高，主题丰富&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;部署步骤回顾&#34;&gt;部署步骤回顾&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;安装Hugo和Git&lt;/li&gt;
+&lt;li&gt;创建Hugo站点&lt;/li&gt;
+&lt;li&gt;配置主题和站点信息&lt;/li&gt;
+&lt;li&gt;部署到GitHub Pages&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;最后&lt;/strong&gt;：希望这篇博客能帮助到和我一样的新手～&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PaperMod on jxqxs 的个人博客</title>
+    <link>https://jxqxs.github.io/tags/papermod/</link>
+    <description>Recent content in PaperMod on jxqxs 的个人博客</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 10 Mar 2026 10:00:00 +0800</lastBuildDate>
+    <atom:link href="https://jxqxs.github.io/tags/papermod/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hugo &#43; PaperMod 搭建个人博客教程</title>
+      <link>https://jxqxs.github.io/posts/hugo-papermod-%E5%85%A5%E9%97%A8/</link>
+      <pubDate>Tue, 10 Mar 2026 10:00:00 +0800</pubDate>
+      <guid>https://jxqxs.github.io/posts/hugo-papermod-%E5%85%A5%E9%97%A8/</guid>
+      <description>手把手教你用 Hugo 和 PaperMod 主题搭建简约美观的个人博客</description>
+    </item>
+  </channel>
+</rss>
