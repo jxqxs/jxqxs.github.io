@@ -1,0 +1,82 @@
+# 核心配置（适配 GitHub Pages + Hugo 0.157.0）
+baseURL = "https://jxqxs.github.io/"
+languageCode = "zh-CN"
+title = "jxqxs 的个人博客"
+theme = "PaperMod"
+defaultContentLanguage = "zh-cn"
+enableEmoji = true
+enableRobotsTXT = true
+enableInlineShortcodes = true
+
+# 关键新增：确保主题 CSS/JS 资源被正确挂载（修复样式丢失核心）
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "i18n"
+    target = "i18n"
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+
+# PaperMod 主题配置（适配 Hugo 0.157.0 语法）
+[params]
+  env = "production"          # 0.157.0 识别的环境变量写法
+  author = "jxqxs"
+  description = "Hugo 0.157.0 + PaperMod 个人博客"
+  
+  # 关键修改：将 profileMode 改为对象格式（新版模板要求）
+  [params.profileMode]
+    enabled = true                      # 启用首页头像模式
+    title = "jxqxs 的技术博客"          # 首页标题（对应原 profileModeTitle）
+    imageUrl = "/images/OIP.jpg"        # 头像路径（对应原 profileModeImage）
+    # 可选：添加副标题（如需）
+    # subtitle = "用 Hugo + PaperMod 搭建的技术博客"
+  
+  # 社交链接
+  socialIcons = [{ name = "github", url = "https://github.com/jxqxs" }]
+
+# 导航菜单
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 3
+
+# 代码高亮（0.157.0 兼容写法）
+[markup.highlight]
+  codeFences = true
+  guessSyntax = true
+  lineNos = true
+  style = "github"
+
+# 分页配置
+[params.pagination]
+  enable = true
+  paginate = 10
+
+# 可选：消除 Raw HTML 省略的警告（无功能影响，仅美化日志）
+ignoreLogs = ['warning-goldmark-raw-html']
+[markup.goldmark.renderer]
+  unsafe = true
